@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hola, soy Fredy Alexander Adarve
 
-<!--
-**alexanderadarve/alexanderadarve** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy ingeniero de sistemas y vivo en Medellín, Colombia. También estudio filosofía en la Universidad de Antioquia.
 
-Here are some ideas to get you started:
+Mi proyecto principal es [Briverba](https://github.com/alexanderadarve/briverba), una app para Android que sirve para guardar notas y palabras, unirlas como un mapa y repasarlas un poco cada día. Está hecha en Unity y C#, con partes en Java para las funciones de Android, y ya está en [Google Play](https://play.google.com/store/apps/details?id=com.briverba.app).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+He trabajado con C#, Unity, Java para Android, Python, y HTML, CSS y JavaScript para páginas web como [briverba.com](https://briverba.com).
+
+Si quieres hablar de algún proyecto o de trabajo, escríbeme a alexanderadarve1203@gmail.com.
+
+---
+
+**In English:** I'm a systems engineer from Medellín, Colombia. My main project is Briverba, an Android app made with Unity and C# that is available on Google Play.
