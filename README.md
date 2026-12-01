@@ -10,4 +10,12 @@ Si quieres hablar de algún proyecto o de trabajo, escríbeme a alexanderadarve1
 
 ---
 
-**In English:** I'm a systems engineer from Medellín, Colombia. My main project is Briverba, an Android app made with Unity and C# that is available on Google Play.
+## Hi, I'm Fredy Alexander Adarve
+
+I'm a systems engineer and I live in Medellín, Colombia. I'm also studying philosophy at the University of Antioquia.
+
+My main project is [Briverba](https://github.com/alexanderadarve/briverba), an Android app for saving notes and words, connecting them like a map and reviewing them a little every day. It's built with Unity and C#, with some Java for the Android features, and it's already on [Google Play](https://play.google.com/store/apps/details?id=com.briverba.app).
+
+I have worked with C#, Unity, Java for Android, Python, and HTML, CSS and JavaScript for websites like [briverba.com](https://briverba.com).
+
+If you'd like to talk about a project or a job, write to me at alexanderadarve1203@gmail.com.
